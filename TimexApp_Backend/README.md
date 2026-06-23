@@ -11,7 +11,7 @@ docker compose up -d postgres
 Run the API:
 
 ```bash
-mvn spring-boot:run
+./mvnw spring-boot:run
 ```
 
 The API is available at `http://localhost:8080/api/public`.
@@ -39,7 +39,7 @@ Override them without editing source files:
 DB_URL=jdbc:postgresql://localhost:5432/timex \
 DB_USERNAME=timex \
 DB_PASSWORD=timex \
-mvn spring-boot:run
+./mvnw spring-boot:run
 ```
 
 Flyway applies schema changes from `src/main/resources/db/migration`.
